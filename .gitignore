@@ -1,0 +1,29 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+config.env
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Base SQLite locale
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+.claude/settings.local.json
+
+# Fichiers locaux non publiés
+CLAUDE.md

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "deploy": {
+    "startCommand": "python suivi.py auto",
+    "restartPolicyType": "NEVER"
+  }
+}
